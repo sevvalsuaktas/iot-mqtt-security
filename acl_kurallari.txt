@@ -1,0 +1,5 @@
+user Sensor_Kullanicisi
+topic write sera/sicaklik
+
+user Klima_Kullanicisi
+topic read sera/sicaklik

@@ -1,0 +1,6 @@
+sertifikalar/*.key
+sertifikalar/*.srl
+sertifikalar/*.csr
+sertifikalar/san.ext
+sifreler.txt
+__pycache__/
